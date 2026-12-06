@@ -1,6 +1,6 @@
 # Full Write-up: Enrollment Dashboard and SQL Validation
 
-Excelerate Data Visualization Associate virtual internship, Team 2, Week 3.
+Excelerate Data Visualization Associate virtual internship, Team 2.
 
 **Dashboard (view only):** https://datastudio.google.com/reporting/6a22ac6f-237f-4713-9fa5-068ab2b55f66
 
